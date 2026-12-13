@@ -1,0 +1,16 @@
+Tool: GitHub Copilot in VS Code
+Source: Stored conversation messages.
+
+User:
+Explain what this terminal command will do. Do not run it.
+
+node --version && npm --version && python3 --version
+
+Assistant:
+The command prints installed runtime versions:
+
+- `node --version` — checks the Node.js version.
+- `npm --version` — checks the npm version.
+- `python3 --version` — checks the Python 3 version.
+
+Because `&&` is used, each command runs only if the previous one succeeds. Output is displayed on separate lines. No files or applications are modified.

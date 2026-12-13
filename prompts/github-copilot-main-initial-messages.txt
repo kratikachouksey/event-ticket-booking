@@ -1,0 +1,14 @@
+Tool: GitHub Copilot in VS Code
+Source: Stored conversation messages; the local PDF path is redacted.
+
+User:
+[Event Ticket Booking System Incubyte Assessment.pdf]([REDACTED LOCAL FILE URI]) I want to create this project
+
+Assistant:
+I’ll turn the assessment into a runnable stack, starting by checking the existing workspace and repository baseline.
+
+User:
+no i want in ruby on rails and postgresql
+
+Assistant:
+Okay, I’ll stop here. I haven’t changed the repository; the Rails gem was installed before the scaffolding command was declined.

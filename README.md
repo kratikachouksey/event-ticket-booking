@@ -17,6 +17,7 @@ SQLite is file-backed at `backend/storage/development.sqlite3`; it is persistent
 backend/       Rails API, models, migrations, seeds, and Minitest suite
 frontend/      React SPA, Tailwind styles, and Playwright browser test
 screenshots/   Application screenshots used in this README
+prompts/       Available AI chat exports and side-chat transcripts
 ```
 
 ## Run locally
@@ -131,6 +132,10 @@ The backend tests were run red before the corresponding routes and booking behav
 
 ## My AI Usage
 
-I used GitHub Copilot for development support. It helped speed up implementation, and I verified the changes with automated tests and browser checks.
+I used GitHub Copilot in VS Code during this assessment.
 
-Before submission, include the unedited AI chat export or share link in the required `prompts/` folder.
+I used it to break the assessment into implementation steps, scaffold and refine the Rails API and React interface, draft backend and browser tests, and diagnose issues found during builds and QA. I reviewed the generated changes and used automated tests and browser checks to verify the booking rules and user flows rather than relying on generated code alone.
+
+AI accelerated setup and iteration, but its suggestions still needed review and validation. Writing tests and manually exercising customer and admin flows helped catch incorrect assumptions and kept the finished behavior aligned with the assessment.
+
+The `prompts/` folder contains the available Copilot export and stored side-chat transcripts. The main export does not include this later continuation of the assessment conversation; add a complete, unedited export of the final session before submission.
