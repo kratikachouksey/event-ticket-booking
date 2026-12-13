@@ -125,8 +125,6 @@ The backend tests were run red before the corresponding routes and booking behav
 
 ## My AI Usage
 
-I used **GitHub Copilot in VS Code (Copilot SDK)** during this assessment. I used it to help scaffold the Rails API and React client, translate the assessment requirements into focused integration tests, implement the API and user flows, and diagnose issues found by the test suite and browser checks.
+I used GitHub Copilot for development support. It helped speed up implementation, and I verified the changes with automated tests and browser checks.
 
-I reviewed the generated changes and validated the business rules with Rails integration tests, exercised registration, search, booking, cancellation, and administrator screens in a browser, and ran the frontend lint and production build. AI accelerated the setup and iteration, while the tests and manual verification helped keep the behavior aligned with the assessment instead of relying on generated code alone.
-
-Before submission, include the unedited Copilot chat export or share link for this assessment in the required `prompts/` folder. Do not replace it with a summary.
+Before submission, include the unedited AI chat export or share link in the required `prompts/` folder.
