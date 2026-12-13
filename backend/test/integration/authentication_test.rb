@@ -5,7 +5,8 @@ class AuthenticationTest < ActionDispatch::IntegrationTest
     post "/api/auth/register", params: {
       name: "Ada Lovelace",
       email: "ada@example.com",
-      password: "correct-horse-battery"
+      password: "correct-horse-battery",
+      role: "admin"
     }
 
     assert_response :created
@@ -60,7 +61,8 @@ class AuthenticationTest < ActionDispatch::IntegrationTest
     post "/api/auth/register", params: {
       name: "Ada Lovelace",
       email: "ada@example.com",
-      password: "correct-horse-battery"
+      password: "correct-horse-battery",
+      role: "admin"
     }
   end
 end

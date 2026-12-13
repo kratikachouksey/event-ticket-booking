@@ -3,6 +3,15 @@ Rails.application.routes.draw do
   post "api/auth/register", to: "api/auth#register"
   post "api/auth/login", to: "api/auth#login"
   get "api/auth/me", to: "api/auth#me"
+  get "api/events/search", to: "api/events#search"
+  get "api/events", to: "api/events#index"
+  post "api/events", to: "api/events#create"
+  put "api/events/:id", to: "api/events#update"
+  delete "api/events/:id", to: "api/events#destroy"
+  post "api/events/:id/book", to: "api/events#book"
+  post "api/events/:id/add-seats", to: "api/events#add_seats"
+  get "api/bookings/me", to: "api/bookings#me"
+  post "api/bookings/:id/cancel", to: "api/bookings#cancel"
 
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html
 
