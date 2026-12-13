@@ -50,6 +50,17 @@ Install Ruby 3.4.9, Bundler, Node.js 20.19+ and npm. From the project root:
 
 3. Open the Vite URL printed in the terminal (normally `http://localhost:5173`). Vite proxies `/api` requests to Rails at `http://127.0.0.1:3000`.
 
+## Deploy
+
+The React frontend is deployed to Vercel, and the Rails API is deployed separately to Render. The API uses a persistent SQLite disk, so the Render web service and disk may incur charges. Review the current Render pricing before creating the service.
+
+1. Import this GitHub repository into Vercel. The root `vercel.json` builds `frontend/` and serves its SPA routes.
+2. Deploy the Rails service from the repository's `render.yaml` Blueprint. Configure `FRONTEND_ORIGINS` with the Vercel production URL (comma-separate additional preview origins if needed). The Blueprint creates a persistent disk and stores all production SQLite databases there.
+3. After Render provides the API URL, set the Vercel environment variable `VITE_API_URL` to that URL (for example, `https://your-api.onrender.com`) and redeploy the frontend.
+4. To create an administrator, set `ADMIN_EMAIL` and `ADMIN_PASSWORD` in the Render service environment. The configured pre-deploy command applies migrations and seeds the admin account.
+
+For local development, leave `VITE_API_URL` unset so Vite continues to proxy API requests to the local Rails server.
+
 ## Features
 
 - Customer registration and login with password hashing and bearer-token authentication.

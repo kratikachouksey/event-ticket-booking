@@ -1,4 +1,5 @@
 const TOKEN_KEY = 'gather-access-token'
+const API_BASE_URL = (import.meta.env.VITE_API_URL || '').replace(/\/+$/, '')
 
 export function getToken() {
   return sessionStorage.getItem(TOKEN_KEY)
@@ -27,7 +28,7 @@ export async function api(path, { token = getToken(), method = 'GET', body } = {
   if (body !== undefined) headers['Content-Type'] = 'application/json'
   if (token) headers.Authorization = `Bearer ${token}`
 
-  const response = await fetch(path, {
+  const response = await fetch(`${API_BASE_URL}${path}`, {
     method,
     headers,
     ...(body !== undefined && { body: JSON.stringify(body) }),
